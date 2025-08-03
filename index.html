@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <form>
+        <h1>Preencha os campos abaixo para se cadastrar</h1>
+        <div class="dados">
+            <input id="nome" placeholder="Nome" required class="input">
+            <label for="nome" >Nome</label>
+        </div>
+        <div class="dados">
+            <input id="e-mail" placeholder="E-mail" required class="input">
+            <label for="e-mail" >E-mail</label>
+        </div>
+        <div>
+            <div class="dados">
+                <input id="senha"  placeholder="****" type="password" required class="input">
+                <label for="senha" >Senha</label>
+            </div>
+            <i class="fa-solid fa-eye" style="display: none;" id="senha__visivel"></i>
+            <i class="fa-solid fa-eye-slash" id="senha__invisivel"></i>
+        </div>
+        <div>
+            <div class="dados">
+                <input id="confirmar__senha"  placeholder="****" type="password" required class="input" name="confirmar__senha">
+                <label for="confirmar__senha" >Confirmar senha</label>
+            </div>
+                <i class="fa-solid fa-eye" style="display: none;" id="confirmar__senha__visivel"></i>
+                <i class="fa-solid fa-eye-slash confirmar__senha"  id="confirmar__senha__invisivel"></i>
+        </div>
+        <p id="mensagem-senha" style="display: none;"></p>
+        <div class="dados">
+            <input id='data' type="date" required class="input">
+            <label for="data" >Data de nascimento</label>
+        </div>
+        <p class="texto__conta__pagamento">Selecione o tipo de conta que deseja criar:</p>
+        <div class="tipo__conta">
+            <label for="tipo-conta-free" id="label-conta-free">Free - R$0.00</label>
+            <input id="tipo-conta-free" type="radio" name="tipo-conta">
+        </div>
+        <div class="tipo__conta">
+            <label for="tipo-conta-basic" id="label-conta-basic">Basic - R$10.00</label>
+            <input id="tipo-conta-basic" type="radio" name="tipo-conta">
+        </div>
+        <div class="tipo__conta">
+            <label for="tipo-conta-premium" id="label-conta-premium">Premium - R$15.00</label>
+            <input id="tipo-conta-premium" type="radio" name="tipo-conta">
+        </div>
+        <div class="itens__pagamento">
+            <p class="texto__conta__pagamento">Selecione a forma de pagamento</p>
+            <div class="conjunto__pagamento">  
+                <div class="tipo__pagamento">
+                    <input id="debito" type="radio" name="pagamento">
+                    <label for="debito" id="label-debito">Cartão de debito</label>
+                </div>
+                <div class="tipo__pagamento">    
+                    <input id="pix" type="radio" name="pagamento">
+                    <label for="pix" id="label-pix">Pix</label>
+                </div>
+                <div class="tipo__pagamento">    
+                    <input id="boleto" type="radio" name="pagamento">
+                    <label for="boleto" id="label-boleto">Boleto</label>
+                </div>
+            </div>  
+        </div>
+        <div class="termos">
+            <input id="termos" type="checkbox" required class="checkbox">
+            <label for="termos">Li e concordo com os termos do contrato</label>
+        </div>
+        <div class="botoes">
+            <button type="submit" id="botao-enviar" class="btn-default">Enviar</button>
+            <button type="reset" class="btn-default">Limpar Campos</button>
+        </div>
+    </form>
+    <script src="main.js"></script>
+</body>
+</html>
